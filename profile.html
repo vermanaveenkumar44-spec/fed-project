@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebTech Practice Dashboard</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="user-box">
+            <div class="avatar">DU</div>
+
+            <div>
+                <h3>Demo User</h3>
+                <p>demo@webtech.practice</p>
+            </div>
+        </div>
+
+        <div class="menu">
+
+            <h4>DASHBOARD</h4>
+
+            <a href="#" class="menu-item">Overview</a>
+
+            <a href="#" class="menu-item active">Profile Settings</a>
+
+            <a href="#" class="menu-item">Security</a>
+
+            <a href="#" class="menu-item">Notification</a>
+
+            <h4>QUICK ACTION</h4>
+
+            <a href="#" class="menu-item">Help & Support</a>
+
+        </div>
+
+        <div class="account">
+            <h4>ACCOUNT</h4>
+            <a href="#" id="logout">Sign out</a>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main">
+
+        <header class="topbar">
+            <b>WebTech Practice Dashboard</b>
+        </header>
+
+
+        <section class="content">
+
+            <div class="profile-card">
+
+                <h2>Profile Settings</h2>
+
+                <h3>Personal Information</h3>
+
+                <form id="profileForm">
+
+                    <div class="grid">
+
+                        <div class="input-box">
+                            <label>Full Name</label>
+                            <input type="text" id="fullName"
+                                   value="Demo User">
+                        </div>
+
+                        <div class="input-box">
+                            <label>Date of Birth</label>
+                            <input type="date" id="dob">
+                        </div>
+
+                        <div class="input-box">
+                            <label>Email Address</label>
+                            <input type="email" id="email"
+                                   value="demo@gmail.com">
+                        </div>
+
+                        <div class="input-box">
+                            <label>Phone Number</label>
+                            <input type="tel" id="phone"
+                                   value="+91 9876543210">
+                        </div>
+
+                    </div>
+
+
+                    <h3>Address Information</h3>
+
+                    <div class="input-box full">
+                        <label>Street Address</label>
+
+                        <textarea id="address"
+                        placeholder="Enter your complete address"></textarea>
+                    </div>
+
+
+                    <div class="grid">
+
+                        <div class="input-box">
+                            <label>PIN Code</label>
+                            <input type="text" id="pin"
+                                   value="123456">
+                        </div>
+
+                        <div class="input-box">
+                            <label>City</label>
+                            <input type="text" id="city"
+                                   value="Ranchi">
+                        </div>
+
+                        <div class="input-box">
+                            <label>Country</label>
+                            <input type="text" id="country"
+                                   value="India">
+                        </div>
+
+                        <div class="input-box">
+                            <label>GitHub Profile</label>
+                            <input type="url" id="github"
+                                   placeholder="https://github.com/username">
+                        </div>
+
+                    </div>
+
+
+                    <div class="buttons">
+
+                        <button type="button"
+                                id="cancelBtn"
+                                class="cancel">
+                            Cancel changes
+                        </button>
+
+                        <button type="submit"
+                                class="save">
+                            Save changes
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="profile1.js"></script>
+
+</body>
+</html>

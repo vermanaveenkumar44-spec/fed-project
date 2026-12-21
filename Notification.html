@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebTech Practice Dashboard</title>
+
+    <link rel="stylesheet" href="style6.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="user-box">
+            <div class="avatar">DU</div>
+
+            <div>
+                <h3>Demo User</h3>
+                <p>demo@webtech.practice</p>
+            </div>
+        </div>
+
+        <div class="menu-section">
+            <h4>DASHBOARD</h4>
+
+            <a href="#" class="menu-item">Overview</a>
+            <a href="#" class="menu-item">Profile Settings</a>
+            <a href="#" class="menu-item">Security</a>
+
+            <a href="#" class="menu-item active">
+                Notification
+            </a>
+        </div>
+
+        <div class="menu-section">
+            <h4>QUICK ACTION</h4>
+            <a href="#" class="menu-item">Help & Support</a>
+        </div>
+
+        <div class="account">
+            <h4>ACCOUNT</h4>
+
+            <button id="signOutBtn" class="signout">
+                Sign out
+            </button>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <h2>WebTech Practice Dashboard</h2>
+        </header>
+
+
+        <section class="content">
+
+            <div class="notification-container">
+
+                <h1>Notifications</h1>
+
+
+                <!-- Notification Preferences -->
+                <div class="section-title">
+                    <i class="fa-solid fa-bell"></i>
+                    <h3>Notification Preferences</h3>
+                </div>
+
+                <p class="description">
+                    Manage how and when you receive notifications about your account activity.
+                </p>
+
+
+                <div class="preference-grid">
+
+                    <!-- Email Notification -->
+                    <div class="preference-card">
+
+                        <i class="fa-regular fa-envelope icon"></i>
+
+                        <h3>Email Notifications</h3>
+
+                        <p>Receive important updates via email</p>
+
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="emailNotification" checked>
+                            <span>Enable email notifications</span>
+                        </label>
+
+                    </div>
+
+
+                    <!-- Security Alerts -->
+                    <div class="preference-card">
+
+                        <i class="fa-solid fa-lock icon"></i>
+
+                        <h3>Security Alerts</h3>
+
+                        <p>Get notified about security changes</p>
+
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="securityAlert" checked>
+                            <span>Enable security alerts</span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Recent Activity -->
+                <div class="recent-title">
+                    <i class="fa-regular fa-file-lines"></i>
+                    <h3>Recent Activity</h3>
+                </div>
+
+
+                <div class="activity-card">
+
+                    <div class="activity-icon">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+
+                    <div class="activity-content">
+
+                        <h3>Profile Updated</h3>
+
+                        <p>
+                            Your profile information was successfully updated
+                        </p>
+
+                        <span>Today</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<script src="script3.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,270 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #222;
+}
+
+header {
+    background: #102d70;
+    color: white;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h3 {
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    border: 1px solid #5274ad;
+    padding: 8px 15px;
+    border-radius: 6px;
+}
+
+button {
+    padding: 9px 15px;
+    border: 1px solid #51c8c5;
+    border-radius: 6px;
+    background: white;
+    cursor: pointer;
+}
+
+.signup {
+    background: #51c8c5;
+    color: white;
+}
+
+
+/* Hero */
+
+.hero {
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.left {
+    width: 50%;
+}
+
+.left h1 {
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.left p {
+    color: #555;
+    line-height: 1.5;
+}
+
+.account {
+    margin-left: 8px;
+}
+
+
+/* Right Box */
+
+.flow {
+    width: 50%;
+    height: 250px;
+    background: white;
+    border: 2px solid #cbd1dc;
+    border-radius: 20px;
+    box-shadow: 0 2px 7px #ccc;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px;
+    position: relative;
+    text-align: center;
+}
+
+.flow div {
+    width: 70%;
+}
+
+.flow p {
+    color: #555;
+    line-height: 1.5;
+}
+
+.flow button {
+    font-size: 28px;
+    padding: 3px 12px;
+    background: #51c8c5;
+    color: white;
+}
+
+.dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+}
+
+.dots span {
+    width: 18px;
+    height: 9px;
+    background: #ddd;
+    border-radius: 10px;
+}
+
+.dots .active {
+    background: #51c8c5;
+}
+
+
+/* About */
+
+.about-section {
+    max-width: 700px;
+    margin: 80px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.about-section > p {
+    color: #555;
+    line-height: 1.5;
+}
+
+.about-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.about-list div {
+    background: white;
+    border: 1px solid #9edddc;
+    padding: 13px;
+    border-radius: 7px;
+}
+
+
+/* Services */
+
+#services {
+    max-width: 1000px;
+    margin: 80px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    text-align: left;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border: 1px solid #bce7e6;
+    border-radius: 20px;
+    box-shadow: 0 2px 5px #ddd;
+}
+
+.card h3 {
+    font-size: 16px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555;
+}
+
+
+/* Footer */
+
+footer {
+    background: #102d70;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+}
+
+
+/* Dark Theme */
+
+.dark {
+    background: #181818;
+    color: white;
+}
+
+.dark .flow,
+.dark .about-list div,
+.dark .card {
+    background: #292929;
+    color: white;
+}
+
+.dark .left p,
+.dark .flow p,
+.dark .card p,
+.dark .about-section > p {
+    color: #ccc;
+}
+
+
+/* Mobile */
+
+@media(max-width: 768px) {
+
+    header,
+    footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .left,
+    .flow {
+        width: 100%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
